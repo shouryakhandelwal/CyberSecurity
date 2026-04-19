@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Amazon Sign-In</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+
+.logo {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.logo img {
+    width: 110px;
+}
+
+.container {
+    width: 350px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+h2 {
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #a6a6a6;
+    border-radius: 3px;
+}
+
+input:focus {
+    border-color: #e77600;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(#f7dfa5, #f0c14b);
+    border: 1px solid #a88734;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(#f5d78e, #eeb933);
+}
+
+.links {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.links a {
+    color: #0066c0;
+    text-decoration: none;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.checkbox-row {
+    margin-top: 10px;
+}
+
+.checkbox-row label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.checkbox-row input {
+    width: auto;
+    margin: 0;
+}
+
+.divider {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 12px;
+    color: #767676;
+    position: relative;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    position: absolute;
+    width: 40%;
+    height: 1px;
+    background: #ddd;
+    top: 50%;
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.create-btn {
+    width: 350px;
+    margin: auto;
+    text-align: center;
+}
+
+.create-btn button {
+    background: #e7e9ec;
+    border: 1px solid #adb1b8;
+}
+
+.footer {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    margin-top: 40px;
+}
+
+.footer a {
+    margin: 0 10px;
+    color: #0066c0;
+    text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg">
+</div>
+
+<div class="container">
+
+    <h2>Sign in</h2>
+
+    <form action="/login" method="POST">
+        <label>Email or mobile phone number</label>
+        <input type="email" name="email" required>
+
+        <label>Password</label>
+        <input type="password" name="password" required>
+
+        <div class="links" style="text-align:right;">
+            <a href="#">Forgot your password?</a>
+        </div>
+
+        <button type="submit">Sign-In</button>
+
+        <div class="links checkbox-row">
+            <label>
+                <input type="checkbox"> Keep me signed in
+            </label>
+        </div>
+
+    </form>
+
+</div>
+
+<div class="divider">New to Amazon?</div>
+
+<div class="create-btn">
+    <button>Create your Amazon account</button>
+</div>
+
+<div class="footer">
+    <a href="#">Conditions of Use</a>
+    <a href="#">Privacy Notice</a>
+    <a href="#">Help</a>
+    <br><br>
+    © 1996-2024, Amazon.com, Inc.
+</div>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+body {
+    font-family: Arial;
+    width: 300px;
+    padding: 15px;
+}
+
+h2 {
+    text-align: center;
+}
+
+#url {
+    margin-top: 10px;
+    font-size: 12px;
+    word-break: break-all;
+    padding: 8px;
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+#score {
+    margin-top: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#result {
+    margin-top: 10px;
+    font-weight: bold;
+    padding: 10px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.safe {
+    color: white;
+    background-color: #4caf50;
+}
+
+.phishing {
+    color: white;
+    background-color: #f44336;
+}
+
+#checkBtn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#checkBtn:hover {
+    background-color: #0b7dda;
+}
